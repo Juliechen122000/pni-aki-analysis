@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """MOVER 多重插补：使用 2026-11-27 冻结的 audit_in 数据重跑。
 
-替代旧 output/p0_mover_rebuilt.csv 与 p2_mover_mi.csv（507 事件）口径。
+替代旧 output/p0_mover_rebuilt.csv 与 p2_mover_mi.csv（旧版事件数）口径。
 输出 MI_frozen_replication.json / .csv。
 """
 import json
