@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "data": "F:/INSPIRE_work/_float_diag/stage1/audit_in/p0_mover_rebuilt.csv",
+    "seed": 20261023,
+    "m": 20,
+    "SD_PNI": 6.445246,
+    "method": "stochastic regression imputation; residual resampling; parameter uncertainty not propagated",
+    "n_fill_predictors": 0
+  },
+  "pool": {
+    "n": 1997,
+    "events": 596,
+    "measured_pni": 1270,
+    "missing_pni": 727
+  },
+  "analytic": {
+    "n": 1980,
+    "events": 586,
+    "measured_pni": 1258,
+    "missing_pni": 722
+  },
+  "imputation_model": {
+    "r2": 0.10989047060649715,
+    "resid_sd": 8.550041947128495
+  },
+  "CCA": {
+    "n": 1258,
+    "events": 367,
+    "OR": 1.3933200393675829,
+    "lo": 1.2526123685550543,
+    "hi": 1.5498335964403003
+  },
+  "MI": {
+    "n": 1980,
+    "events": 586,
+    "OR": 1.4038021217563021,
+    "lo": 1.2738907111468831,
+    "hi": 1.5469619016793925,
+    "FMI": 0.2648951271532335
+  }
+}
